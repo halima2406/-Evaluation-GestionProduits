@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "y074wBAamR8=",
+  "success": true,
+  "projectFilePath": "/Users/halimalenacamara/Documents/L3/C#/GestionProduits/GestionProduitsMVC.csproj",
+  "expectedPackageFiles": [
+    "/Users/halimalenacamara/.nuget/packages/microsoft.netcore.app.ref/8.0.21/microsoft.netcore.app.ref.8.0.21.nupkg.sha512",
+    "/Users/halimalenacamara/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.21/microsoft.aspnetcore.app.ref.8.0.21.nupkg.sha512",
+    "/Users/halimalenacamara/.nuget/packages/microsoft.netcore.app.host.osx-arm64/8.0.21/microsoft.netcore.app.host.osx-arm64.8.0.21.nupkg.sha512"
+  ],
+  "logs": []
+}
